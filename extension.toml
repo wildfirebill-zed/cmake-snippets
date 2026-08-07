@@ -1,0 +1,8 @@
+id = "cmake-snippets"
+name = "CMake Snippets"
+version = "0.0.1"
+schema_version = 1
+authors = ["Wildfirebill"]
+description = "Snippets for CMake."
+repository = "https://github.com/example/cmake-snippets"
+snippets = ['./snippets/cmake.json']
